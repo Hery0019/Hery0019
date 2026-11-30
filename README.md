@@ -47,7 +47,7 @@ software engineer · backend & databases · open for freelance
 location   Antananarivo, Madagascar · remote
 focus      business applications, databases, and AI in the tools teams already use
 languages  French, English
-site       imhery.dev
+site       iamhery.dev
 reply      within 24 hours
 ```
 
