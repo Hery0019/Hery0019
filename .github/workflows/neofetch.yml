@@ -1,0 +1,64 @@
+name: Refresh the terminal cards
+
+# Redraws assets/boot.svg and assets/neofetch.svg (scripts/geek.py) with live GitHub numbers.
+# The README loads them through cdn.jsdelivr.net/gh/<repo>@main/..., like the logo, so a new
+# drawing only needs a commit on main and a jsDelivr purge; the README itself is never touched.
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # once a day, off the top of the hour (GitHub queues those the most)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/geek.py, .github/workflows/neofetch.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neofetch
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the push step may have to rebase on a Pac-Man commit
+
+      - name: Draw the cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/geek.py
+
+      - name: Refuse a broken SVG
+        run: |
+          set -euo pipefail
+          for f in assets/boot.svg assets/neofetch.svg; do
+            python3 -c "import sys, xml.dom.minidom; xml.dom.minidom.parse(sys.argv[1])" "$f"
+            grep -q 'neofetch\|ssh hery' "$f"
+          done
+
+      - name: Commit and purge jsDelivr
+        run: |
+          set -uo pipefail
+          if git diff --quiet -- assets; then echo "cards unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/boot.svg assets/neofetch.svg
+          git commit -q -m "Redraw the terminal cards [skip ci]"
+          for attempt in 1 2 3; do
+            if git push -q origin HEAD:main; then
+              for f in boot.svg neofetch.svg; do
+                curl -fsS --max-time 30 "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@main/assets/$f" > /dev/null \
+                  && echo "purged $f" || echo "::warning::jsDelivr purge of $f failed; it refreshes within 12 h anyway"
+              done
+              exit 0
+            fi
+            echo "push rejected (main moved, probably the Pac-Man), rebasing"
+            sleep 10
+            git pull -q --rebase origin main || exit 1
+          done
+          echo "::warning::could not push after 3 attempts; the next run retries"

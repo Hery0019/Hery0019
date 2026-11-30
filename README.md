@@ -41,25 +41,82 @@ software engineer · backend & databases · open for freelance
 
 </div>
 
-### `~/about`
+<!--
+  ┌───────────────────────────────────────────────┐
+  │  you are reading the source. respect.         │
+  │  $ sudo hire hery                             │
+  │  [sudo] password for you: ********            │
+  │  hery is not in the sudoers file.             │
+  │  This incident will be reported... to Hery.   │
+  └───────────────────────────────────────────────┘
+  The two terminal cards below are drawn by scripts/geek.py and refreshed every day by
+  .github/workflows/neofetch.yml. Like the logo, they go through jsDelivr @main (see the note
+  at the top), never through raw.githubusercontent.com.
+-->
+
+### `~/boot`
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/Hery0019/Hery0019@main/assets/boot.svg" alt="Boot log: postgresql and spring-boot services started, free_time not found, open for freelance" width="100%"/>
+</p>
+
+### `$ neofetch`
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/Hery0019/Hery0019@main/assets/neofetch.svg" alt="neofetch: Madagascar, backend and databases, live GitHub numbers and most used languages" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,nestjs,php,postgres,mysql,react,nextjs,ts,tailwind,docker,git,linux&perline=13" alt="java · spring · nest · php · postgresql · mysql · react · next.js · typescript · tailwind · docker · git · linux"/>
+</p>
+
+<details>
+<summary><code>$ man hery</code></summary>
 
 ```text
-location   Antananarivo, Madagascar · remote
-focus      business applications, databases, and AI in the tools teams already use
-languages  French, English
-site       iamhery.dev
-reply      within 24 hours
+HERY(1)                      User Commands                      HERY(1)
+
+NAME
+       hery - software engineer, backend & databases
+
+SYNOPSIS
+       hery [--backend] [--database] [--ai] <your-project>
+
+DESCRIPTION
+       Builds business applications, designs the databases under them,
+       and brings AI into the tools teams already use.
+       Runs from Antananarivo, Madagascar (UTC+3). Works remote.
+
+OPTIONS
+       --backend     java, spring boot, nest, php
+       --database    postgresql, mysql, oracle
+       --front       react, next.js, typescript, tailwind
+       --ai          prompt engineering, agents inside existing tools
+
+EXIT STATUS
+       0      the project shipped
+       1      free_time not found (see BUGS)
+
+BUGS
+       Replies within 24 hours, even to bug reports.
+
+SEE ALSO
+       iamhery.dev, linkedin(1), whatsapp(1), mail(1)
+
+Hery RAKOTONARIVO                 2026                          HERY(1)
 ```
 
-### `~/projects`
+</details>
 
-```text
-prepwork       ts · spring · react    a scaffolding CLI, plus the specs for the agent inside it
-Ledger         c++20 · cmake          an embedded SQL engine with plain-text storage
-huffman        java · servlet · pg    Huffman coding, step by step
-MobileCrypto   react native · expo    a crypto wallet: auth, portfolio, transactions, charts
-chess          java · swing           a full chess game, no framework
-BoulangeHery   java · servlet · pg    a bakery: products, stock, sales
+### `$ ls -la ~/projects`
+
+```console
+drwxr-xr-x  prepwork       ts · spring · react    a scaffolding CLI, plus the specs for the agent inside it
+drwxr-xr-x  Ledger         c++20 · cmake          an embedded SQL engine with plain-text storage
+drwxr-xr-x  huffman        java · servlet · pg    Huffman coding, step by step
+drwxr-xr-x  MobileCrypto   react native · expo    a crypto wallet: auth, portfolio, transactions, charts
+drwxr-xr-x  chess          java · swing           a full chess game, no framework
+drwxr-xr-x  BoulangeHery   java · servlet · pg    a bakery: products, stock, sales
 ```
 
 [`prepwork`](https://github.com/Hery0019/prepwork) ·
@@ -70,16 +127,7 @@ BoulangeHery   java · servlet · pg    a bakery: products, stock, sales
 [`BoulangeHery`](https://github.com/Hery0019/BoulangeHery) ·
 [`all repositories ↗`](https://github.com/Hery0019?tab=repositories)
 
-### `~/stack`
-
-```text
-backend    java · spring boot · nest · php
-data       postgresql · mysql · oracle
-front      react · next.js · typescript · tailwind
-tooling    docker · git · prompt engineering
-```
-
-### `~/stats`
+### `$ htop`
 
 <p align="center">
   <a href="https://github.com/Hery0019?tab=repositories">
@@ -98,7 +146,7 @@ tooling    docker · git · prompt engineering
   </a>
 </p>
 
-### `~/contributions`
+### `$ git log --graph --all`
 
 <!-- The Pac-Man is loaded through jsDelivr, pinned to a commit of the output branch, on purpose.
      GitHub proxies external images through camo, whose Fastly backend is not the one behind
@@ -117,7 +165,7 @@ tooling    docker · git · prompt engineering
   <img src="https://cdn.jsdelivr.net/gh/Hery0019/Hery0019@388fb86eb0fe800212a07eedf67bb763fd355bdc/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph" width="100%"/>
 </picture>
 
-### `~/contact`
+### `$ cat ~/.contact`
 
 ```console
 $ mail herakotonarivo@gmail.com
@@ -130,3 +178,9 @@ $ open iamhery.dev
 [`whatsapp`](https://wa.me/261380732115) ·
 [`linkedin`](https://www.linkedin.com/in/herakotonarivo/) ·
 [`iamhery.dev`](https://iamhery.dev)
+
+```console
+hery@madagascar:~$ exit
+logout
+Connection to madagascar closed. Thanks for visiting ▌
+```
