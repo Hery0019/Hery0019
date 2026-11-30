@@ -132,16 +132,16 @@ drwxr-xr-x  BoulangeHery   java · servlet · pg    a bakery: products, stock, s
 <p align="center">
   <a href="https://github.com/Hery0019?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hery0019&show_icons=true&count_private=true&hide_border=true&theme=github_dark&title_color=22d3ee&icon_color=22d3ee&ring_color=22d3ee"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Hery0019&show_icons=true&count_private=true&hide_border=true&title_color=0891b2&icon_color=0891b2&ring_color=0891b2"/>
-      <img src="https://github-readme-stats.vercel.app/api?username=Hery0019&show_icons=true&count_private=true&hide_border=true&theme=github_dark&title_color=22d3ee&icon_color=22d3ee&ring_color=22d3ee" alt="GitHub stats" height="170"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-delta-three-59.vercel.app/api?username=Hery0019&show_icons=true&hide_border=true&theme=github_dark&title_color=22d3ee&icon_color=22d3ee&ring_color=22d3ee"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-delta-three-59.vercel.app/api?username=Hery0019&show_icons=true&hide_border=true&title_color=0891b2&icon_color=0891b2&ring_color=0891b2"/>
+      <img src="https://github-readme-stats-delta-three-59.vercel.app/api?username=Hery0019&show_icons=true&hide_border=true&theme=github_dark&title_color=22d3ee&icon_color=22d3ee&ring_color=22d3ee" alt="GitHub stats" height="170"/>
     </picture>
   </a>
   <a href="https://github.com/Hery0019?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hery0019&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=22d3ee"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hery0019&layout=compact&langs_count=8&hide_border=true&title_color=0891b2"/>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hery0019&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=22d3ee" alt="Most used languages" height="170"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-delta-three-59.vercel.app/api/top-langs/?username=Hery0019&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=22d3ee"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-delta-three-59.vercel.app/api/top-langs/?username=Hery0019&layout=compact&langs_count=8&hide_border=true&title_color=0891b2"/>
+      <img src="https://github-readme-stats-delta-three-59.vercel.app/api/top-langs/?username=Hery0019&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=22d3ee" alt="Most used languages" height="170"/>
     </picture>
   </a>
 </p>
