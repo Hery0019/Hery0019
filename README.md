@@ -73,7 +73,7 @@ BoulangeHery   java · servlet · pg    a bakery: products, stock, sales
 ### `~/stack`
 
 ```text
-backend    java · spring boot · node · php
+backend    java · spring boot · nest · php
 data       postgresql · mysql · oracle
 front      react · next.js · typescript · tailwind
 tooling    docker · git · prompt engineering
